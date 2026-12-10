@@ -6,6 +6,11 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
+    reports: 'Reports',
+    mainNavigation: 'Main navigation',
+    collapseSidebar: 'Collapse sidebar',
+    expandSidebar: 'Expand sidebar',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +117,13 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders yet. Place one from the Restocking tab.',
+      submittedDate: 'Submitted',
+      leadTime: 'Lead Time',
+      days: '{count} days'
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -126,6 +138,39 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Set a budget and restock the items with the fastest-growing demand',
+    budget: 'Available Budget',
+    budgetHint: 'Items are added in order of forecast growth until the budget runs out.',
+    recommendations: 'Recommended Items',
+    noRecommendations: 'The budget is too small for any item. Move the slider to the right.',
+    partial: 'partial',
+    summary: 'Order Summary',
+    selectedTotal: 'Order Total',
+    remaining: 'Remaining Budget',
+    leadTime: 'Delivery Lead Time',
+    itemsSelected: '{count} items selected',
+    days: '{count} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing order...',
+    success: 'Order {number} submitted. Expected delivery: {date}.',
+    viewOrders: 'View in Orders',
+    error: 'Could not place the order',
+    table: {
+      include: 'Include',
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      growth: 'Growth',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
@@ -204,6 +249,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'

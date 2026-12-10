@@ -6,6 +6,11 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
+    reports: 'レポート',
+    mainNavigation: 'メインナビゲーション',
+    collapseSidebar: 'サイドバーを折りたたむ',
+    expandSidebar: 'サイドバーを展開',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +117,13 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submitted: {
+      title: '送信済みの注文',
+      empty: '補充発注はまだありません。補充発注タブから注文してください。',
+      submittedDate: '送信日',
+      leadTime: 'リードタイム',
+      days: '{count}日'
+    },
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -126,6 +138,39 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算を設定し、需要の伸びが大きい品目から補充します',
+    budget: '利用可能な予算',
+    budgetHint: '予算がなくなるまで、予測の伸び率が高い順に品目を追加します。',
+    recommendations: '推奨品目',
+    noRecommendations: '予算が少なすぎて品目を追加できません。スライダーを右に動かしてください。',
+    partial: '一部',
+    summary: '注文概要',
+    selectedTotal: '注文合計',
+    remaining: '残りの予算',
+    leadTime: '配達リードタイム',
+    itemsSelected: '{count}品目を選択中',
+    days: '{count}日',
+    placeOrder: '注文する',
+    placing: '注文中...',
+    success: '注文 {number} を送信しました。配達予定日: {date}',
+    viewOrders: '注文タブで見る',
+    error: '注文できませんでした',
+    table: {
+      include: '含める',
+      sku: 'SKU',
+      item: '品目',
+      trend: '傾向',
+      growth: '伸び率',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
     }
   },
 
@@ -204,6 +249,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '送信済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
@@ -353,6 +399,14 @@ export default {
     'Drive Pulley': 'ドライブプーリー',
     'LED Driver IC': 'LEDドライバIC',
     '5V 10A Switching Power Supply': '5V 10Aスイッチング電源',
+    'Industrial Widget Type A': '産業用ウィジェット タイプA',
+    'Steel Bearing Assembly': 'スチールベアリングアセンブリ',
+    'High-Temperature Gasket': '耐熱ガスケット',
+    'Electric Motor 5HP': '電動モーター 5HP',
+    'Oil Filter Cartridge': 'オイルフィルターカートリッジ',
+    'Pressure Relief Valve': '圧力逃し弁',
+    'Temperature Sensor Module': '温度センサーモジュール',
+    'Logic Controller Board': 'ロジックコントローラーボード',
     '12V 5A Power Supply Module': '12V 5A電源モジュール',
     '24V 3A Industrial Power Supply': '24V 3A産業用電源',
     'Dual Output ±15V Power Supply': 'デュアル出力±15V電源',
